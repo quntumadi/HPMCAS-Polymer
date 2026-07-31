@@ -1,0 +1,69 @@
+; GENERATED WITH Auto_Martini M3FF for NPX
+; Developed by: Kiran Kanekal, Tristan Bereau, and Andrew Abi-Mansour
+; updated to Martini 3 force field by Magdalena Szczuka
+; supervised by Matthieu Chavent, Pierre Poulain and Paulo C. T. Souza 
+; SMILES code : C[C@@H](C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)[O-]
+
+
+[moleculetype]
+; molname       nrexcl
+  NPX         1
+
+[atoms]
+; id      type   resnr residue atom    cgnr    charge  mass ;  smiles    ; atom_num
+   1       TC3     1   NPX     C01       1        0    36   ;   CC       ; atoms: C0, C1,          
+   2       TC5     1   NPX     C02       2        0    45   ;   C=C      ; atoms: C2, C3,          
+   3       TC5e    1   NPX     C03       3        0     0   ;   C=C      ; atoms: C4, C5,          
+   4       TC5     1   NPX     C04       4        0    45   ;   C=C      ; atoms: C6, C7,          
+   5       TC5     1   NPX     C05       5        0    45   ;   C=C      ; atoms: C8, C9,          
+   6       TC5     1   NPX     C06       6        0    45   ;   C=C      ; atoms: C10, C11,          
+   7       TN3ah    1   NPX     P01       7        0    36   ;   CO       ; atoms: O12, C13,          
+   8       SQ2n     1   NPX     Q01       8       -1    54   ;   O=C[O-]  ; atoms: C14, O15, O16,          
+
+
+[bonds]
+;  i   j     funct   length   force.c.
+   1   2     1       0.29       25000.00
+   1   8     1       0.26       25000.00
+   2   4     1       0.30       25000.00
+   5   6     1       0.30       25000.00
+   5   7     1       0.32       25000.00
+#ifndef FLEXIBLE
+[constraints]
+#endif
+;  i   j     funct   length
+   2   5     1       0.45    1000000
+   2   6     1       0.37    1000000
+   4   5     1       0.37    1000000
+   4   6     1       0.51    1000000
+[angles]
+;  i  j  k    funct  angle  force.c.
+   1  2  5       1    132.3  100.0
+   1  2  7       1    150.1  100.0
+   1  2  8       1    46.8   250.0
+   1  4  5       1    126.3  100.0
+   1  5  6       1    71.4   100.0
+   1  5  7       1    140.8  100.0
+   1  8  4       1    67.0    30.0
+   1  8  5       1    70.6    30.0
+   1  8  6       1    65.3    30.0
+   1  8  7       1    71.8    30.0
+   2  6  7       1    140.2  100.0
+[dihedrals]
+;  i  j  k  l  funct  angle  force.c.
+   1  4  2  6    2    157.7  100.0
+   4  2  5  7    2    178.6  100.0
+   5  2  6  7    2    1.2     50.0
+   5  2  6  4    2    0.3    100.0
+
+[virtual_sitesn]
+; site funct  constructing atom indices
+   3       1     5 2 6 4                     
+[exclusions]
+1 2 3 4 5 6 7 8
+2 3 4 5 6 7 8
+3 4 5 6 7 8
+4 5 6 7 8
+5 6 7 8
+6 7 8
+7 8
